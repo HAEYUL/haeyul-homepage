@@ -20,7 +20,7 @@ const signatureDishes = [
   },
   {
     name: '자연만두전골',
-    price: '15,000',
+    price: '16,000',
     badge: null,
     image:
       'https://storage.readdy-site.link/project_files/0e6e3994-96df-4b84-bc53-47c91305057c/367b86f0-34cc-4543-bac0-5e6efd2467d2_compressed_unnamed.webp',
